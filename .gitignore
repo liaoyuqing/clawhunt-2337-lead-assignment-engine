@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+REVIEW.md
+evidence/tmp/
+.pytest_cache/
